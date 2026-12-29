@@ -1,4 +1,4 @@
-# Week 2 – Persona Stress Test: Jharna Thapa
+# Week 2 – Persona Stress Test: Jharna Thapa Hypothetical name 
 
 **Date:** 29 Dec 2026
 **Workshop activity:** Persona swap and stress test (Week 2 slides)
