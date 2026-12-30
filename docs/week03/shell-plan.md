@@ -1,5 +1,6 @@
 # Week 3 – RoomPaau Shell Plan
 
+
 **Date:** 29 December 2026
 **Workshop activity:** Plan the Shell (Week 3 lecture)
 **Based on:** Room Seeker Journey in `docs/week02/navigation-map.png` and user stories M2, M3, M4, M5 and M6 in `docs/week02/user-stories.md`
